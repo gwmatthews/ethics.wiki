@@ -1,5 +1,3 @@
-This Wiki is intended to serve two purposes.
+This book was produced with bookdown using the Rstudio IDE. Bookdown is a R package that enables one to produce books and technical documentation simultaneously in a variety of formats including HTML, pdf, and various ebook formats as well starting from source text written in markdown or its variant rmarkdown. These are easy to use formats that are converted to the output formats by the backend programs that are integrated into Rstudio, especially pandoc and some LaTeX engine or other.
 
-- First it will serve as a roadmap about what needs to be done in the short, medium and long term on this project. If the author is the only one involved it will serve to keep him on task! If others contribute it will help organize priorities.
-
-- Second, I'll write some documentation on how this book was produced so others can use this system for their own open source book projects.
+In other words, to write a book and have it be formatted for web, print and other media, once need not do much coding at all. All of the machinery of Rstudio, pandoc, LaTeX does the heavy lifting and the author is free to write.
